@@ -1,0 +1,1 @@
+var e=`/son/assets/fig09-BCJydnpB.png`;export{e as t};
